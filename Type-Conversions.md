@@ -10,17 +10,17 @@
 ## Coercion (Implicit)
 ### Rules
 
-| Source Type(s)   | Target Type      | Condition(s)                                               |
-|:-----------------|:-----------------|:-----------------------------------------------------------|
-| All              | Any              |                                                            |
-| All              | Union            | Target Union contains a member of Source Type              |
-| Numeric, Pointer | Boolean          |                                                            |
-| Integer          | Float            |                                                            |
-| Integer          | Integer          | Sign matches and Target is Larger                          |
-| Signed Integer   | Unsigned Integer | Source is a positive constant less than Target's Max Value |
-| Unsigned Integer | Signed Integer   | Target's Max Value is larger than the Source's             |
-| Pointer          | Pointer          | Either Source or Target is Rawptr                          |
-| Enum             | Integer          | Target's Max Value is larger than the Source's             |
+| Source Type(s)   | Target Type | Condition(s)                                               |
+|:-----------------|:------------|:-----------------------------------------------------------|
+| All              | Any         |                                                            |
+| All              | Union       | Target Union contains a member of Source Type              |
+| Numeric, Pointer | Boolean     |                                                            |
+| Integer          | Float       |                                                            |
+| Integer          | Integer     | Sign matches and Target is Larger                          |
+| Signed           | Unsigned    | Source is a positive constant less than Target's Max Value |
+| Unsigned         | Signed      | Target's Max Value is larger than the Source's             |
+| Pointer          | Pointer     | Either Source or Target is Rawptr                          |
+| Enum             | Integer     | Target's Max Value is larger than the Source's             |
 
 ## Cast (Explicit)
 ### Rules
