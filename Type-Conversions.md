@@ -19,6 +19,7 @@
 | Integer          | Integer     | Sign matches and Target is Larger                          |
 | Signed           | Unsigned    | Source is a positive constant less than Target's Max Value |
 | Unsigned         | Signed      | Target's Max Value is larger than the Source's             |
+|                  |             | Source is a constant less than Target's Max Value |
 | Pointer          | Pointer     | Either Source or Target is Rawptr                          |
 | Enum             | Integer     | Target's Max Value is larger than the Source's             |
 
