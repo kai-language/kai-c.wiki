@@ -10,16 +10,16 @@
 ## Coercion (Implicit)
 ### Rules
 
-| Source Type(s)   | Target Type    | Condition(s)                                  |
-|:-----------------|:---------------|:----------------------------------------------|
-| All              | Any            |                                               |
-| All              | Union          | Target Union contains a member of Source Type |
-| Numeric, Pointer | Boolean        |                                               |
-| Integer          | Float          |                                               |
-| Integer          | Integer        | Signedness matches and Target is Larger       |
-| Unsigned Integer | Signed Integer | Target is Larger                              |
-| Pointer          | Pointer        | Either Source or Target is Rawptr             |
-| Enum             | Integer        | Target's Max Value is larger than the Enum's  |
+| Source Type(s)   | Target Type    | Condition(s)                                   |
+|:-----------------|:---------------|:-----------------------------------------------|
+| All              | Any            |                                                |
+| All              | Union          | Target Union contains a member of Source Type  |
+| Numeric, Pointer | Boolean        |                                                |
+| Integer          | Float          |                                                |
+| Integer          | Integer        | Sign matches and Target is Larger              |
+| Unsigned Integer | Signed Integer | Target's Max Value is larger than the Source's |
+| Pointer          | Pointer        | Either Source or Target is Rawptr              |
+| Enum             | Integer        | Target's Max Value is larger than the Source's |
 
 ## Cast (Explicit)
 ### Rules
